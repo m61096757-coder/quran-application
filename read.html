@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قراءة السورة</title>
+    <link rel="stylesheet" href="master.css">
+</head>
+<body>
+
+    <div class="read-page-container">
+        <!-- زرار يرجع المستخدم لصفحة الفهرس تاني -->
+        <a href="swar.html" class="back-btn">⬅️ العودة إلى الفهرس</a>
+       <a href="index.html" class="back-home"><button>العودة الى الصفحة الرئيسية</button></a>
+        <!-- عنوان السورة اللي هيتغير ديناميكياً -->
+        <h1 id="surah-title" class="main-title">جاري تحميل السورة...</h1>
+        
+        <!-- الحاوية اللي هينزل جواها نص القرآن -->
+        <div id="quran-read-container">
+            <p class="loading-text">جاري تحميل الآيات المباركة...</p>
+        </div>
+    </div>
+    <script src="code.js"></script>
+</body>
+</html>
